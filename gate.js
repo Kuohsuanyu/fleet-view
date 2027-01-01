@@ -2,7 +2,7 @@
    其他檔案都加密過，檔名也是亂碼。密碼只在這台裝置上使用，不會送出去。格式見 ../build.mjs */
 'use strict';
 (() => {
-  const VER = '6e37bb18';                                           // 產生網站時換成版本
+  const VER = 'c4341969';                                           // 產生網站時換成版本
   const app = document.getElementById('app'), S = window.crypto && crypto.subtle, enc = new TextEncoder(), SHA = { name: 'HMAC', hash: 'SHA-256' };
   const hex = u => [...u].map(b => b.toString(16).padStart(2, '0')).join(''), raw = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
   const el = (tag, attrs, ...kids) => { const e = document.createElement(tag); Object.entries(attrs || {}).forEach(([k, v]) => e.setAttribute(k, v)); e.append(...kids); return e; };

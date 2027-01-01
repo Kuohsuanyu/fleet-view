@@ -232,6 +232,15 @@ a.fl-repo:hover{border-color:var(--ink)}
 .pl-list .r{text-align:right;white-space:nowrap}
 .pl-list td[data-h="分期"],.pl-list td[data-h="項目"]{white-space:nowrap}
 @media(max-width:1020px){.pl-net{grid-template-columns:minmax(0,1fr);gap:44px}.pl-net .via{right:auto;left:16px;top:-40px;width:auto;padding:8px 0 0 24px}.pl-net .via::after{left:6px;right:auto;top:6px;bottom:auto;height:20px;border-top:0;border-left:2px solid var(--ink)}.pl-net .via::before{right:auto;left:2px;top:26px;bottom:auto;border:5px solid transparent;border-top:7px solid var(--ink);border-bottom:0}.pl-net ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}.pl-pcs{grid-template-columns:repeat(2,minmax(0,1fr))}.pl-calc{grid-template-columns:minmax(0,1fr)}}
+.pl-test .r{text-align:right;white-space:nowrap}
+.pl-test td:first-child{white-space:nowrap}
+.pl-test .buy td{background:#fdeef0}
+.pl-test .maybe td{color:var(--sub)}
+.pl-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-top:20px}
+.pl-two h3{font-size:18px;margin-bottom:10px}
+.pl-weeks{list-style:none;margin:0;padding:0}
+.pl-weeks li{display:grid;grid-template-columns:5em 1fr;padding:9px 0;border-top:1px solid var(--line)}
+.pl-pass{margin:0;padding-left:1.2em;display:grid;gap:7px}
 @media(max-width:860px){.pl-top{grid-template-columns:minmax(0,1fr);gap:28px}.pl-rack{max-width:420px}}
-@media(max-width:760px){.tabs{padding:0 8px 0 0}.tabs a{padding:11px 10px}.top .brand{padding:12px 16px}.plan h2{margin-top:38px}.pl-room,.pl-pcs,.pl-bars{grid-template-columns:minmax(0,1fr)}.pl-calc{padding:16px}.pl-need div{grid-template-columns:minmax(0,1fr);gap:0}.pl-fail td:first-child{font-size:16px}.pl-list .r{text-align:left}.pl-list td[data-h="數量"]::before,.pl-list td[data-h="單價"]::before,.pl-list td[data-h="小計"]::before{content:attr(data-h) "：";color:var(--sub)}}
+@media(max-width:760px){.tabs{padding:0 8px 0 0}.tabs a{padding:11px 10px}.top .brand{padding:12px 16px}.plan h2{margin-top:38px}.pl-two{grid-template-columns:minmax(0,1fr);gap:24px}.pl-test .r{text-align:left;white-space:normal}.pl-test .buy{background:#fdeef0}.pl-test .buy td{background:none}.pl-test td[data-h="要花多少"]::before,.pl-test td[data-h="20 台時"]::before{content:attr(data-h) "：";color:var(--sub)}.pl-room,.pl-pcs,.pl-bars{grid-template-columns:minmax(0,1fr)}.pl-calc{padding:16px}.pl-need div{grid-template-columns:minmax(0,1fr);gap:0}.pl-fail td:first-child{font-size:16px}.pl-list .r{text-align:left}.pl-list td[data-h="數量"]::before,.pl-list td[data-h="單價"]::before,.pl-list td[data-h="小計"]::before{content:attr(data-h) "：";color:var(--sub)}}
 @media print{.top,.pl-form{display:none}.pl-calc{grid-template-columns:1fr}body{background:#fff}section,article,tr{break-inside:avoid}}
