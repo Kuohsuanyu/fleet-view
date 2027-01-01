@@ -2,7 +2,7 @@
    其他檔案都加密過，檔名也是亂碼。密碼只在這台裝置上使用，不會送出去。格式見 ../build.mjs */
 'use strict';
 (() => {
-  const VER = 'c4341969';                                           // 產生網站時換成版本
+  const VER = '3f65cd34';                                           // 產生網站時換成版本
   const app = document.getElementById('app'), S = window.crypto && crypto.subtle, enc = new TextEncoder(), SHA = { name: 'HMAC', hash: 'SHA-256' };
   const hex = u => [...u].map(b => b.toString(16).padStart(2, '0')).join(''), raw = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
   const el = (tag, attrs, ...kids) => { const e = document.createElement(tag); Object.entries(attrs || {}).forEach(([k, v]) => e.setAttribute(k, v)); e.append(...kids); return e; };
@@ -81,7 +81,7 @@
         input.select();
       }
     };
-    app.replaceChildren(el('div', { class: 'front' }, el('div', { class: 'face' }, el('p', {}, '工業技術研究院'), el('p', {}, '生物機電與環境科技中心'), el('h1', {}, '車隊架構'), el('p', { class: 'sub' }, '架構、資料庫、實測數據、修改紀錄')), f));
+    app.replaceChildren(el('div', { class: 'front' }, el('div', { class: 'face' }, el('p', {}, '工業技術研究院'), el('p', {}, '生物機電與環境科技中心'), el('h1', {}, '車隊展示'), el('p', { class: 'sub' }, '每台車和它的感測器')), f));
     if (matchMedia('(pointer: fine)').matches) input.focus();
   }
 
